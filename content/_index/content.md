@@ -10,14 +10,9 @@ weight = 110
 #title_align = "left" # Default is center, can be left, right or center
 +++
 
-**Note**: CrownLabs is migrating to a new cluster, hence **temporarily** we currently have TWO clusters running, with two different set of users.
-**If you are not sure which one is your, try to login in the old cluster**.
+CrownLabs provides immediate access to your **remote computing labs** using only a **browser**.
 
-<br>
-
-CrownLabs provides immediate access to your **remote computing labs**, without any special requirements: just a **browser**!
-
-Do not pollute your laptop with all the tools required by your subjects: connect to your remote environment, with everything **ready to go**, already set up.
+Forget about the need to install all the tools required for different subjects on your personal computer: you just connect to your remote environments, with everything **ready to go**, already set up.
 
 You can also cooperate with your **groupmates**, sharing the same working environment and allowing both to operate at the same time.
 
